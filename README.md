@@ -1,35 +1,3 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:123B50,100:16C79A&height=190&section=header&text=AVIRAJ%20DAS%20ADHIKARI&fontSize=38&fontColor=F4F7FA&fontAlignY=38&desc=AI%20ENGINEER%20%7C%20GENERATIVE%20AI%20%7C%20LLM%20APPLICATIONS&descAlignY=60&descSize=14" alt="Aviraj Das Adhikari — AI Engineer" width="100%" />
-
-### Building reliable AI applications, agents, and retrieval systems.
-
-**AI Engineer · Hyderabad, India**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aviraj-das-adhikari-667080248/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:avirajcal456@gmail.com)
-
-</div>
-
----
-
-## About
-
-I’m a Computer Science graduate focused on production-oriented LLM applications, RAG systems, and tool-using agents. I build with **Python, FastAPI, LangChain, LangGraph, and vector search**, with attention to evaluation, application safety, and dependable backend behavior.
-
-## Featured AI projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🛍️ ShopAssist Pro
-**Customer support assistant with grounded answers**
-
-Built an AI support assistant for order status, returns, delivery, and store policies.
-
-- Customer-scoped order tools with server-verified identity
-- Hybrid RAG with citations, chat memory, and a relevance gate
 - Input redaction, prompt-injection detection, and output guards
 - Model fallback, health endpoints, Prometheus metrics, and CI
 
@@ -99,4 +67,3 @@ Vellore Institute of Technology, Amaravati · 2020 – 2024
 **Interested in practical AI engineering, reliable agents, and useful LLM products.**
 
 </div>
-
