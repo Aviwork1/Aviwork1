@@ -1,78 +1,104 @@
-# Aviraj Das Adhikari
+<div align="center">
 
-**AI Engineer** · Generative AI · LLM Applications  
-Hyderabad, India
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0B1020&height=185&section=header&text=AVIRAJ%20DAS%20ADHIKARI&fontSize=40&fontColor=EAFBF6&fontAlignY=42&desc=AI%20ENGINEER%20%2F%20GENERATIVE%20AI%20%2F%20LLM%20APPLICATIONS&descAlignY=67&descSize=14" alt="Aviraj Das Adhikari — AI Engineer" width="100%" />
 
-[LinkedIn](https://www.linkedin.com/in/aviraj-das-adhikari-667080248/) / [Email](mailto:avirajcal456@gmail.com) / [GitHub](https://github.com/Aviwork1)
+### Building reliable AI applications, agents, and retrieval systems.
 
-> I build AI applications that can be evaluated, secured, and operated—not just demonstrated.
+**AI Engineer · Hyderabad, India**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aviraj-das-adhikari-667080248/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:avirajcal456@gmail.com)
+
+</div>
 
 ---
 
-### Profile
+## About
 
-Computer Science graduate working on production-oriented LLM applications, retrieval-augmented generation, and tool-using agents. My work combines Python and backend engineering with practical concerns like identity checks, human approvals, retrieval quality, and failure handling.
+I’m a Computer Science graduate focused on production-oriented LLM applications, RAG systems, and tool-using agents. I build with **Python, FastAPI, LangChain, LangGraph, and vector search**, with attention to evaluation, application safety, and dependable backend behavior.
 
-### Selected work
+## Featured AI projects
 
-#### 01 — ShopAssist Pro
-**Customer support, grounded in store and order data**  
-[Repository](https://github.com/Aviwork1/shopassist-pro)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-An AI support assistant for order status, returns, delivery, and store policies.
+### 🛍️ ShopAssist Pro
+**Customer support assistant with grounded answers**
 
-- Hybrid RAG with citations, chat memory, and a relevance gate for unsupported questions
-- Customer-scoped order tools with server-verified identity to prevent cross-account access
+Built an AI support assistant for order status, returns, delivery, and store policies.
+
+- Customer-scoped order tools with server-verified identity
+- Hybrid RAG with citations, chat memory, and a relevance gate
 - Input redaction, prompt-injection detection, and output guards
-- LiteLLM retries and model fallback, plus health and readiness endpoints
-- Offline tests, retrieval and live evaluation suites, Prometheus metrics, and GitHub Actions CI
+- Model fallback, health endpoints, Prometheus metrics, and CI
 
-Python / FastAPI / LangChain / Qdrant / Redis / LiteLLM / Docker
+Python · FastAPI · LangChain · Qdrant · Redis · LiteLLM · Docker
 
-#### 02 — AI Card Dispute Agent
-**A controlled workflow for dispute triage and filing**  
-[Repository](https://github.com/Aviwork1/ai-card-dispute-agent)
+[View repository ↗](https://github.com/Aviwork1/shopassist-pro)
 
-An agent built with a fixed LangGraph state machine, with application-side checks and human approval steps.
+</td>
+<td width="50%" valign="top">
+
+### 💳 AI Card Dispute Agent
+**Human-approved dispute workflow**
+
+Developed an agent that supports card-dispute triage through case filing using a fixed LangGraph workflow.
 
 - OTP authentication and permission checks in every tool
-- Bank-officer approval for disputes of ₹25,000 or more
-- Card blocking limited to fraud claims
-- Idempotent writes, fault injection, and retry handling for downstream failures
-- 17-case golden evaluation suite and 23 end-to-end tests across MCP, FastAPI, and Streamlit
-- Deployed on Render
+- Human approval for disputes of ₹25,000 or more
+- Idempotent writes and retry handling for downstream failures
+- 17-case golden evaluation suite and 23 end-to-end tests
 
-Python / LangGraph / LangChain / FastAPI / Streamlit / SQLite / MCP
+Python · LangGraph · FastAPI · Streamlit · SQLite · MCP
 
-### Engineering toolkit
+[View repository ↗](https://github.com/Aviwork1/ai-card-dispute-agent)
 
-| Focus | Tools and methods |
-|---|---|
-| Languages | Python, SQL, Java, Bash |
-| AI / ML | PyTorch, TensorFlow, scikit-learn, XGBoost, Hugging Face Transformers, ONNX, LoRA / QLoRA |
-| LLMs / agents | OpenAI, Claude, Gemini, Llama 3, LangChain, LangGraph, CrewAI, AutoGen, MCP, tool calling |
-| Retrieval | Hybrid search, reranking, FAISS, Pinecone, pgvector, Qdrant, LlamaIndex, Text-to-SQL |
-| Evaluation / safety | RAGAS, DeepEval, Promptfoo, LLM-as-judge, guardrails, PII redaction, prompt-injection detection |
-| Backend / data / MLOps | FastAPI, Docker, Redis, PostgreSQL, MLflow, GitHub Actions, Prometheus, pandas, NumPy, PySpark, Databricks, Airflow |
+</td>
+</tr>
+</table>
 
-### Experience
+## Technical toolkit
 
-**MERN Full Stack Internship Program — Ethnus CodeMitra**  
+**Languages**  
+Python · SQL · Java · Bash
+
+**AI and machine learning**  
+PyTorch · TensorFlow · scikit-learn · XGBoost · Hugging Face Transformers · ONNX · LoRA / QLoRA
+
+**LLMs and agents**  
+OpenAI · Claude · Gemini · Llama 3 · LangChain · LangGraph · CrewAI · AutoGen · MCP · Tool calling
+
+**Retrieval, evaluation, and safety**  
+Hybrid search · Reranking · FAISS · Pinecone · pgvector · Qdrant · LlamaIndex · RAGAS · DeepEval · Promptfoo · Guardrails · PII redaction
+
+**Backend, data, and MLOps**  
+FastAPI · Docker · Redis · PostgreSQL · MLflow · GitHub Actions · Prometheus · pandas · NumPy · PySpark · Databricks · Airflow
+
+## Experience
+
+**MERN Full Stack Internship Program · Ethnus CodeMitra**  
 *May 2023 – July 2024*
 
-Built and deployed a full-stack e-commerce platform with product filtering, cart management, and checkout workflows. Implemented JWT / bcrypt authentication and role-based access control, with REST APIs for inventory, user profiles, and order tracking.
+Built and deployed a full-stack e-commerce platform with product filtering, cart management, and checkout workflows. Implemented JWT and bcrypt authentication, role-based access control, and REST APIs for inventory, profiles, and order tracking.
 
-### Education
+## Education
 
-**Bachelor of Technology, Computer Science and Engineering**  
-Vellore Institute of Technology, Amaravati · *Aug 2020 – May 2024*
+**B.Tech, Computer Science and Engineering**  
+Vellore Institute of Technology, Amaravati · 2020 – 2024
 
-### Research
+## Research
 
-- “Smart Health Prediction Using Machine Learning.” *International Journal for Multidisciplinary Research*, Vol. 5, Issue 5, Sep–Oct 2023. **IJFMR23057602**
-- “Recommendation Systems using Artificial Intelligence and using Machine Learning.” *Grenze International Journal of Engineering and Technology*, Jun 2024.
+- “Smart Health Prediction Using Machine Learning.” *International Journal for Multidisciplinary Research*, Vol. 5, Issue 5, 2023. IJFMR23057602
+- “Recommendation Systems using Artificial Intelligence and using Machine Learning.” *Grenze International Journal of Engineering and Technology*, June 2024.
+
+<div align="center">
 
 ---
 
-<sub>Interested in AI engineering roles focused on dependable LLM products, retrieval, and agent workflows.</sub>
+**Interested in practical AI engineering, reliable agents, and useful LLM products.**
+
+</div>
+
+
 
